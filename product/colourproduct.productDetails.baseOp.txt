@@ -1,0 +1,13 @@
+colour:product.productDetails.baseOptions[0].options[1].color
+
+size :product.sizeData.sizechart[0].brickBrandSizes[0].sizeName
+
+discount_code
+code:product.productDetails.potentialPromotions[0].code
+description : product.productDetails.potentialPromotions[0].description
+maxSavingPrice : product.productDetails.potentialPromotions[0].maxSavingPrice
+
+name : product.productDetails.name
+brand : product.productDetails.brandName
+image : product.productDetails.images[16].url
+product.productDetails.variantOptions[4].modelImage.url
