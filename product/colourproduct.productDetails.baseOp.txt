@@ -11,3 +11,12 @@ name : product.productDetails.name
 brand : product.productDetails.brandName
 image : product.productDetails.images[16].url
 product.productDetails.variantOptions[4].modelImage.url
+
+product.productDetails.variantOptions[4].modelImage.url
+product.productDetails.baseOptions[0].options[0].modelImage.url
+product.productDetails.images[3].url
+product.productDetails.images[12].url
+product.productDetails.baseOptions[0].selected.modelImage.url
+product.productDetails.baseOptions[0].options[2].modelImage.url
+product.productDetails.images[12].url
+product.productDetails.images[12].url

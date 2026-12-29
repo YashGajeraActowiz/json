@@ -84,4 +84,7 @@ output={
     "return_policy":return_policy,
     "our_promises":our_promises
 }
+f1=open("ans.json","w")
+json.dump(output,f1,indent=4)
+f1.close()
 print(json.dumps(output,indent=4))
